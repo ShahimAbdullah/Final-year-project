@@ -1,0 +1,41 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Proposed grounded search-report output",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "summary",
+    "event_ids",
+    "source_ids",
+    "limitations",
+    "requires_human_review"
+  ],
+  "properties": {
+    "summary": {
+      "type": "string"
+    },
+    "event_ids": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string"
+      }
+    },
+    "source_ids": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string"
+      }
+    },
+    "limitations": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "requires_human_review": {
+      "const": true
+    }
+  }
+}

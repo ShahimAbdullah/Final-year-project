@@ -1,0 +1,18 @@
+Item,Quantity,Unit low USD,Unit high USD,Line low USD,Line high USD,Notes
+Purchased 450 mm frame,1,25,50,25,50,Prefer validated load-bearing frame; CAD is conceptual
+Matched motor + prop set,4,18,30,72,120,2212 920 KV candidates; verify >=800–950 g thrust requirement
+30 A ESC,4,10,20,40,80,"Match protocol, voltage, genuine continuous rating"
+Pixhawk-class autopilot,1,80,180,80,180,Includes vibration isolation; exact model affects wiring
+GPS and compass module,1,20,45,20,45,Compatible electrical levels and connector
+Power module + distribution board,1,25,50,25,50,Select from measured peak/continuous current
+3S 5200 mAh LiPo,1,35,65,35,65,"Mass, discharge rating and connector verification required"
+5 V >=5 A regulator,1,15,30,15,30,Verify thermal and load performance
+Raspberry Pi 4,1,55,85,55,85,Ground inference; encoding/recording onboard
+Camera Module 3 + ribbon,1,25,40,25,40,Verify FOV and focus for aerial footage
+microSD card,1,8,15,8,15,Reliable storage; use supported speed
+RC transmitter and receiver,1,60,120,60,120,Pilot override; may be reused
+Telemetry radio pair,1,30,65,30,65,Choose locally legal band and power
+Balanced LiPo charger,1,35,65,35,65,Compatible charger and power supply
+"Wires, connectors, fasteners, mounts",1,20,40,20,40,Include suitable wire gauge and insulation
+Spare propeller sets,2,5,10,10,20,Matched size and rotation
+Ground laptop (existing),1,0,0,0,0,Hardware must be benchmarked; purchase not included

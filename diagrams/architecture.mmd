@@ -1,0 +1,19 @@
+flowchart LR
+  RC[Pilot RC transmitter] --> RX[RC receiver]
+  RX --> FC[Autopilot: flight control and failsafes]
+  GPS[GNSS and compass] --> FC
+  FC --> ESC[Four ESCs and motors]
+  FC --> TEL[Telemetry radio pair]
+  TEL --> GCS[Ground control and pose log]
+  CAM[RGB camera] --> PI[Pi: encode and local recording]
+  PI -->|Local Wi-Fi video| AI[Ground laptop: detect and track]
+  AI --> UI[Operator review dashboard]
+  GCS -->|Time-aligned observation position| UI
+  UI --> STORE[Event log and snapshots]
+  STORE --> RET[Scoped event and procedure retrieval]
+  KB[Approved versioned procedure notes] --> RET
+  RET --> LLM[Ground-side pretrained LLM]
+  RET --> TEMPLATE[Deterministic report fallback]
+  LLM --> VALIDATE[Schema, citation and factual checks]
+  TEMPLATE --> VALIDATE
+  VALIDATE --> REPORT[Human-reviewed search summary]

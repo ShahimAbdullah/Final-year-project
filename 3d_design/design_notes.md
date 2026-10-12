@@ -1,0 +1,9 @@
+# 3D concept — editable OpenSCAD source and STL assembly
+Units: millimetres. The assembly STL includes solid propeller clearance discs and simplified component shapes; it is for visualisation, NOT for printing an entire flight-capable drone. Commercial components are dimensional placeholders, not manufacturer CAD.
+Open drone_concept.scad in OpenSCAD. Set `part="assembly"`, `part="frame"`, or `part="camera_mount"`. Change wheelbase and dimensions only after checking actual purchased parts. F5 previews, F6 renders, File → Export exports meshes.
+450 mm diagonal motor spacing, 254 mm propeller envelopes, 140 x 140 x 3 mm conceptual plates; 24 x 12 mm solid conceptual arms. Four 4 mm plate holes are at (+/-50, +/-50) mm. Holes are illustrative; commercial frame fasteners may differ.
+Camera mount concept: 42 x 38 x 3 mm base, 42 x 3 x 28 mm upright, two 3.2 mm base holes and 16 mm illustrative lens opening. Camera board holes, optics orientation and cable clearance are NOT matched to a purchased Camera Module 3. Revise before printing; aim camera downward/obliquely after choosing lens/FOV.
+Battery placeholder 135 x 44 x 25 mm; Pi placeholder 85 x 56 x 12 mm; autopilot placeholder 60 x 45 x 18 mm. Confirm actual envelopes, isolation mounts, heat sinks and cable bends.
+No structural stress analysis, aerodynamic validation, mass/inertia extraction, material selection or vibration qualification has been performed. Use a purchased load-bearing frame for the initial prototype. STL camera_mount is only a dimensional starting point, not a validated mount.
+Coordinate rotor indices are not firmware motor numbers. Follow the selected autopilot's X-frame numbering and rotation diagram. Balance the real assembly with battery and payload installed.
+Rebuild meshes with: openscad -o drone_assembly.stl drone_concept.scad; openscad -D 'part="camera_mount"' -o camera_mount_concept.stl drone_concept.scad.
