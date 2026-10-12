@@ -10,10 +10,6 @@ Prepared for an AI final-year project. Undergraduate level, 16-week schedule and
 - 3d_design/: editable OpenSCAD, STL concept exports, mechanical notes and views.
 - planning/: itemised estimated USD budget and future validation checklist.
 
-## Save to your Windows folder
-Download FINAL_YEAR_PROJECT.zip. Create D:\FINAL YEAR PROJECT. Extract the ZIP to D:\ so its included FINAL YEAR PROJECT folder lands at that exact path (merge only after reviewing existing files). Alternatively extract elsewhere and copy its contents into your chosen folder. This cloud session cannot access or create your Windows D: drive.
-No macro, installer or executable application is included. Open DOCX in Word/LibreOffice; SVG in a browser; SCAD in OpenSCAD; STL in a mesh viewer.
-
 ## Before approval or construction
 Replace student/institution/supervisor placeholders and confirm your university template, timeline and budget. Obtain exact hardware datasheets and local prices. The circuit is conceptual wiring, not a verified pin-level schematic or PCB. CAD is visual/mechanical concept, not a flight-qualified airframe. No AI model has been trained and no aircraft assembled or tested by this package. Numerical acceptance targets and endurance are proposed goals/estimates, not results.
 The drone flags possible people; an operator reviews alerts. Drone GPS is an observation location, not a detected person's precise location. Follow local flight approvals and use a qualified pilot for controlled trials.
