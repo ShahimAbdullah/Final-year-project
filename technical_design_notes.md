@@ -2,9 +2,9 @@
 
 ## Project details
 
-Degree: Undergraduate Artificial Intelligence (assumed level; confirm with supervisor).
+Class: BS AI | Semester: 6th
 Team: Hafiz Shahim Abdullah (S2024AI013) and Dayan Amjad (S2024AI007)
-Institution: [University / department] | Supervisor: Dr. Farukh Khan
+Department: Artificial Intelligence | Supervisor: Dr. Farukh Khan
 Proposal date: 12 October 2026 | Proposed duration: 16 weeks
 Status: Proposal and engineering concept; hardware has not been purchased, assembled, or flight-tested.
 Working budget: modest-cost RGB prototype; final costs require local quotations.
