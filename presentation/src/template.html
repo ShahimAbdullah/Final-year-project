@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FYP-I Defence: AI Search-and-Rescue Drone</title>
+<meta name="claude:search" content="Animated 3D slide presentation of a final-year project proposal on an AI-assisted search-and-rescue drone. Step through eight slides with a flying quadcopter, exploded hardware view, data pipeline and timeline.">
+<style>
+  :root{--ink:#eaf2ff;--muted:#9fb3d1;--acc:#ff8a3d;--cy:#4fd1ff;--panel:rgba(10,19,36,.82)}
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{height:100%;overflow:hidden;background:#060b17;color:var(--ink);font:16px/1.5 "Segoe UI",system-ui,Arial,sans-serif}
+  canvas{position:fixed;inset:0;display:block;touch-action:none}
+  #panel{position:fixed;left:3vw;top:50%;transform:translateY(-50%);width:min(42vw,640px);max-height:84vh;overflow:auto;
+    padding:clamp(16px,2.4vw,36px);background:var(--panel);border:1px solid rgba(120,170,255,.18);border-radius:18px}
+  #panel.in>*{animation:rise .6s both}
+  #panel.in>*:nth-child(2){animation-delay:.08s}#panel.in>*:nth-child(3){animation-delay:.16s}#panel.in>*:nth-child(4){animation-delay:.24s}
+  @keyframes rise{from{opacity:0;transform:translateY(18px)}}
+  .kicker{color:var(--cy);letter-spacing:.14em;text-transform:uppercase;font-size:clamp(11px,.9vw,14px);font-weight:600}
+  h1{font-size:clamp(26px,3vw,48px);line-height:1.12;margin:.25em 0 .5em}
+  ul{list-style:none}li{margin:.55em 0;padding-left:1.1em;position:relative;font-size:clamp(14px,1.15vw,19px)}
+  li::before{content:"";position:absolute;left:0;top:.6em;width:7px;height:7px;border-radius:2px;background:var(--acc)}
+  b{color:var(--acc);font-weight:600}
+  .note{margin-top:1em;color:var(--muted);font-size:clamp(12px,.9vw,14px)}
+  #bar{position:fixed;left:0;right:0;bottom:0;display:flex;gap:8px;align-items:center;justify-content:center;padding:10px}
+  button{background:var(--panel);color:var(--ink);border:1px solid rgba(120,170,255,.3);border-radius:9px;padding:7px 13px;cursor:pointer;font:inherit;font-size:14px}
+  button:hover,button[aria-pressed=true]{border-color:var(--acc)}
+  #num{min-width:52px;text-align:center;color:var(--muted);font-size:14px}
+  #prog{position:fixed;top:0;left:0;height:4px;background:linear-gradient(90deg,var(--cy),var(--acc));transition:width .6s}
+  #notes{position:fixed;right:2vw;bottom:64px;width:min(520px,92vw);max-height:40vh;overflow:auto;padding:16px;background:#0d1730f2;border-radius:12px;border:1px solid var(--cy);font-size:14px;display:none}
+  #err{position:fixed;top:12px;left:12px;right:12px;color:#ffb4a0;display:none}
+  .hide #panel,.hide #bar,.hide #notes{display:none}
+  @media (max-aspect-ratio:1/1){#panel{left:3vw;width:94vw;top:auto;bottom:62px;transform:none;max-height:50vh}#bar button.opt{display:none}}
+</style>
+</head>
+<body>
+<div id="prog"></div>
+<div id="err">3D graphics could not start in this browser. Try Chrome or Edge with hardware acceleration on. The slide text still works.</div>
+<main id="panel"></main>
+<aside id="notes"></aside>
+<nav id="bar">
+  <button id="prev" aria-label="Previous slide">&#9664;</button>
+  <span id="num"></span>
+  <button id="next" aria-label="Next slide">&#9654;</button>
+  <button id="auto" class="opt" aria-pressed="false">Auto (A)</button>
+  <button id="nbtn" class="opt" aria-pressed="false">Notes (N)</button>
+  <button id="full">Full screen (F)</button>
+</nav>
+<script>/*APP*/</script>
+</body>
+</html>
